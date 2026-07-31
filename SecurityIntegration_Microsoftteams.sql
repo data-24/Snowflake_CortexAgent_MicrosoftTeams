@@ -33,8 +33,8 @@ CREATE OR REPLACE SECURITY INTEGRATION entra_id_cortex_agents_integration
     TYPE = EXTERNAL_OAUTH
     ENABLED = TRUE
     EXTERNAL_OAUTH_TYPE = AZURE
-    EXTERNAL_OAUTH_ISSUER = 'https://login.microsoftonline.com/9373235a-d205-4602-9e86-9c9cf1240f36/v2.0'---
-    EXTERNAL_OAUTH_JWS_KEYS_URL = 'https://login.microsoftonline.com/9373235a-d205-4602-9e86-9c9cf1240f36/discovery/v2.0/keys'
+    EXTERNAL_OAUTH_ISSUER = 'https://login.microsoftonline.com/93732-------6/v2.0'---
+    EXTERNAL_OAUTH_JWS_KEYS_URL = 'https://login.microsoftonline.com/9----9c9cf1240f36/discovery/v2.0/keys'
     EXTERNAL_OAUTH_AUDIENCE_LIST = ('5a840489-78db-4a42-8772-47be9d833efe')
     EXTERNAL_OAUTH_TOKEN_USER_MAPPING_CLAIM = ('email', 'upn')
     EXTERNAL_OAUTH_SNOWFLAKE_USER_MAPPING_ATTRIBUTE = 'email_address'
@@ -50,7 +50,7 @@ desc SECURITY INTEGRATION entra_id_cortex_agents_integration;
 
 
 CREATE OR REPLACE  USER  Priyanka
-    PASSWORD          = 'TempPassw0rd!Change'      -- temporary; they change it
+    PASSWORD          = 'rtrgfdgfd'      -- temporary; they change it
     LOGIN_NAME        = 'Priyanka'
     DISPLAY_NAME      = 'Priyanka Pandey'
     EMAIL             = 'pndy36@gmail.com'
@@ -78,9 +78,9 @@ describe user admin;
 SHOW ROLES LIKE '%READER%';
 SHOW GRANTS TO ROLE READER_ROLE;
 
----ALTER USER ADMIN SET EMAIL ='pndy36@gmail.com';---------- 'priyanka@priyankapandey.onmicrosoft.com';
 
----ALTER USER ADMIN SET EMAIL ='priyanka@priyankapandey.onmicrosoft.com';---------- 'priyanka@priyankapandey.onmicrosoft.com';
+
+---ALTER USER ADMIN SET EMAIL ='priyanka@priyankapandey.onmicrosoft.com';---------- same as AZURE
 ---ALTER USER ADMIN SET DEFAULT_ROLE = ACCOUNTADMIN;          -- a role that can use the agent
 ----ALTER USER ADMIN SET DEFAULT_WAREHOUSE = HEALTHCARE_WH;
 ---DESCRIBE USER admin;
